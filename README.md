@@ -163,6 +163,7 @@ Awesome software projects sub-categorized by focus.
 ### Geodynamics
 - [Underworld](https://github.com/underworldcode/underworld2) - ![Python](media/icon/python.png) Computational tools for the geodynamics community.
 ### Magnetotellurics
+- [AlertaSolar](https://github.com/CEF-SOLAR/SOLARALERT) – Single-file HTML5/JS heliophysics early warning HMI with live NOAA L1/INTERMAGNET telemetry, 10k-run P-DBM CME ensemble, and global CRUST1.0/LITHO1.0 1D geoelectric GIC proxy modeling for critical infrastructure.
 - [MATE](https://github.com/sinanozaydin/MATE) - ![Python](media/icon/python.png) A Python program for interpreting magnetotelluric models of the mantle.
 - [MTPy](https://github.com/MTgeophysics/mtpy) - ![Python](media/icon/python.png) A Python Toolbox for magnetotelluric data processing, analysis, modelling and visualization.
 - [Razorback](https://github.com/brgm/razorback) – ![Python](media/icon/python.png) An Python library for magnetotelluric robust processing.
